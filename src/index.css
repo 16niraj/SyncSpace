@@ -1,1 +1,51 @@
 @import "tailwindcss";
+
+/* Dark mode overrides for React Quill Snow theme */
+.syncspace-quill-dark .ql-toolbar.ql-snow {
+  background-color: #1e1e2e;
+  border-color: #2d2d3d;
+}
+
+.syncspace-quill-dark .ql-toolbar.ql-snow .ql-stroke {
+  stroke: #d1d5db;
+}
+
+.syncspace-quill-dark .ql-toolbar.ql-snow .ql-fill {
+  fill: #d1d5db;
+}
+
+.syncspace-quill-dark .ql-toolbar.ql-snow .ql-picker {
+  color: #d1d5db;
+}
+
+.syncspace-quill-dark .ql-toolbar.ql-snow .ql-picker-options {
+  background-color: #1e1e2e;
+  border-color: #2d2d3d;
+}
+
+.syncspace-quill-dark .ql-toolbar.ql-snow button:hover .ql-stroke,
+.syncspace-quill-dark .ql-toolbar.ql-snow button.ql-active .ql-stroke,
+.syncspace-quill-dark .ql-toolbar.ql-snow .ql-picker-label:hover .ql-stroke,
+.syncspace-quill-dark .ql-toolbar.ql-snow .ql-picker-label.ql-active .ql-stroke {
+  stroke: #a875ff;
+}
+
+.syncspace-quill-dark .ql-toolbar.ql-snow button:hover .ql-fill,
+.syncspace-quill-dark .ql-toolbar.ql-snow button.ql-active .ql-fill {
+  fill: #a875ff;
+}
+
+.syncspace-quill-dark .ql-toolbar.ql-snow .ql-picker-label:hover,
+.syncspace-quill-dark .ql-toolbar.ql-snow .ql-picker-item:hover,
+.syncspace-quill-dark .ql-toolbar.ql-snow .ql-picker-item.ql-selected {
+  color: #a875ff;
+}
+
+.syncspace-quill-dark .ql-container.ql-snow {
+  background-color: #181825;
+  color: #e5e7eb;
+}
+
+.syncspace-quill-dark .ql-editor.ql-blank::before {
+  color: #6b7280;
+}
