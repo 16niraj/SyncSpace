@@ -64,14 +64,14 @@ npm install
 1. Create a new Supabase project.
 2. Open the **SQL Editor** in your Supabase dashboard and run [`supabase/setup.sql`](./supabase/setup.sql).
    * This creates the `rooms` table with ID/content length constraints, enables Realtime, configures Row Level Security (RLS) policies, and creates the public `room-files` Storage bucket with a 5MB file size limit.
-   * *Note:* Supabase SQL Editor may show a *"destructive operations"* warning because the script uses `DROP POLICY IF EXISTS` to safely replace policies without duplicating them, no tables or stored data are deleted.
+   * *Note:* Supabase SQL Editor may show a "destructive operations" warning because the script uses `DROP POLICY IF EXISTS` to safely replace policies without duplicating them, no tables or stored data are deleted.
 3. **If upgrading an existing `rooms` table** created before `supabase/setup.sql`, run this once in the SQL Editor to add the content-length constraint:
    ```sql
    ALTER TABLE public.rooms
      ADD CONSTRAINT rooms_content_max_len
      CHECK (content IS NULL OR char_length(content) <= 1100000);
    ```
-4. *(Optional)* Enable `pg_cron` under **Database → Extensions** and run the commented `cron.schedule(...)` snippet in [`supabase/setup.sql`](./supabase/setup.sql) to delete expired rooms automatically every hour.
+4. *(Optional)* Enable `pg_cron` under **Database -> Extensions** and run the commented `cron.schedule(...)` snippet in [`supabase/setup.sql`](./supabase/setup.sql) to delete expired rooms automatically every hour.
 
 ### 4. Configure environment variables
 Create a `.env.local` file in the project root (ignored by Git) with your Supabase credentials:
